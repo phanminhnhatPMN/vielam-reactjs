@@ -1,0 +1,26 @@
+[
+  {
+    "id": 1,
+    "title": "Frontend Developer (ReactJS)",
+    "company": "FPT Software",
+    "location": "Hà Nội",
+    "salary": "15 – 25 triệu/tháng",
+    "desc": "Phát triển giao diện người dùng cho các ứng dụng web hiện đại bằng ReactJS."
+  },
+  {
+    "id": 2,
+    "title": "Backend Developer (NodeJS)",
+    "company": "Viettel Digital",
+    "location": "TP. Hồ Chí Minh",
+    "salary": "18 – 28 triệu/tháng",
+    "desc": "Xây dựng API hiệu năng cao, quản lý dữ liệu và tối ưu hóa hệ thống backend."
+  },
+  {
+    "id": 3,
+    "title": "UI/UX Designer",
+    "company": "Tiki Corporation",
+    "location": "Hồ Chí Minh",
+    "salary": "12 – 20 triệu/tháng",
+    "desc": "Thiết kế giao diện người dùng hiện đại, thân thiện, đảm bảo trải nghiệm tốt nhất."
+  }
+]

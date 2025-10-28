@@ -1,0 +1,6 @@
+[
+  { "id": 1, "title": "Gói Tư Vấn Hướng Nghiệp", "price": 199000, "image": "https://scontent.fhan14-5.fna.fbcdn.net/v/t39.30808-6/486938669_1055827116581571_6811317351172212096_n.jpg?_nc_cat=106&ccb=1-7&_nc_sid=127cfc&_nc_ohc=CLJ_nUSVjbEQ7kNvwHuj7o0&_nc_oc=AdnZRurA_UqhvoOmkxJ_1R725fZaaZxNxoeXAdDAq-rASA5f_dTs1uozHoNC2mIqIzM&_nc_zt=23&_nc_ht=scontent.fhan14-5.fna&_nc_gid=HlhQ0e9pc8x6bI37oQalHw&oh=00_AfdQRlzfyYDo4mH1NW5EgI1aqqz4cC6-dTHKH8MMyEiujA&oe=6900CD1C", "stock": 50 },
+  { "id": 2, "title": "Khoá Học CV & Phỏng Vấn", "price": 299000, "image": "https://aten.edu.vn/wp-content/uploads/2024/03/impactus-khoa-hoc-viet-so-yeu-ly-lich-va-tap-luyen-phong-van.png", "stock": 40 },
+  { "id": 3, "title": "Bộ Test Tính Cách MBTI", "price": 99000,  "image": "https://tracuuthansohoc.com/wp-content/uploads/2023/07/bai-trac-nghiem-tinh-cach-mbti-2-1.jpg", "stock": 100 },
+  { "id": 4, "title": "Gói Ôn Phỏng Vấn 1-1",   "price": 399000, "image": "https://oritoeicdreamjob.com/upload/images/z4971551941701_acb0900714ef0875b512086a5f19e264.jpg", "stock": 20 }
+]
